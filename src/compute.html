@@ -1,0 +1,30 @@
+<section class="panel" id="computePanel" hidden>
+<h2>Run a program</h2>
+<div class="samples" style="margin-bottom:12px"><button id="engineC">Engine</button><button id="readerC">Card readers</button></div>
+<div id="inspectC" hidden>
+<div class="samples"><button id="bothC">Both</button><button id="opC">Operation</button><button id="varC">Variable</button></div>
+<div id="facesC"></div>
+<p>Left selects the operation. Right selects a store address and whether to read or save. A hole lets a needle pass. A solid patch pushes it back.</p>
+<details><summary>How the readers were reconstructed</summary>
+<p><a href="https://fourmilab.ch/babbage/hpb.html" target="_blank" rel="noopener">Henry Babbage’s 1888 account, sections 20 and 21</a> describes separate strings on moving prisms with intermittent advance. This study uses four faces and shows only the cards around each prism.</p>
+<p>The left positions mean +, −, ×, ÷. The right positions mean V0 to V7, then read and save. These punches, needle lengths, timing and support frames are modern choices. The reader motion illustrates the decoded program. The drive and loose card chains remain incomplete.</p></details></div>
+<div class="samples"><button id="fourC">Four operations</button><button id="negativeC">Two negatives</button><button id="wideC">40 digits</button></div>
+<details id="editC"><summary>Edit the cards</summary>
+<p>Load one signed integer per line. Then write an instruction per line. Reading clears both inputs. The answer can reuse either address.</p>
+<textarea id="codeC" aria-label="Program text" spellcheck="false" rows="11"></textarea>
+<p>Use V0 through V7. A keyboard minus, * or / works too. An arrow or -&gt; points to the destination.</p>
+<div class="samples"><button id="applyC">Load program</button><button id="undoC">Discard edits</button></div></details>
+<p role="alert" id="errorC" hidden></p>
+<div id="eqC"></div><div class="result9" id="totalC"></div>
+<div class="controls"><button class="primary" id="runC">Run</button><button class="secondary" id="stepC">Step</button><button class="secondary" id="zeroC">Reset</button></div>
+<div class="line9"><button class="secondary" id="prevC" aria-label="Previous instruction">‹</button><strong id="posC"></strong><button class="secondary" id="nextC" aria-label="Next instruction">›</button></div>
+<input type="range" id="seekC" min="0" step=".01" value="0" aria-label="Program time">
+<p id="explainC"></p>
+<div class="line9"><select id="levelsC" aria-label="Visible program digits"><option value="3">3 digits + sign</option><option value="40">40 digits + sign</option></select><select id="speedC" aria-label="Playback speed"><option value="32">Quick</option><option value="143">Original pace</option><option value="350">Study</option></select></div>
+<small>Operation cards</small><div class="deckS" id="opsC"></div>
+<div id="varsC" class="deckS"></div>
+<small>Store · settled numbers</small><div id="storeC"></div>
+<details><summary>How this program works</summary><p>Click an operation to see it start. Step advances one mechanical cycle. Gold marks the active card. A read clears a number after its transfer. A write takes effect at the end of its cycle.</p>
+<p>All 40 digits operate in both views. Division keeps the integer quotient. Products wider than one store column stop the program before it starts.</p>
+<p>The editor and three addresses per operation are modern conventions. The physical card reader, mill reset between instructions and full barrel sequencing remain unresolved.</p></details>
+</section>

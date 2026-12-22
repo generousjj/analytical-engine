@@ -1,0 +1,16 @@
+<section class="panel" id="trainPanel" hidden>
+<h2>Table gearing</h2>
+<p>One level of the mill. Lower one pinion to connect a table to the central wheel. The other eight sit above the teeth.</p>
+<div id="picks17" class="deckS"></div>
+<div class="samples"><button id="all17">All nine</button><button id="near17">Inspect teeth</button><button id="top17">From above</button></div>
+<label class="slow"><input type="checkbox" id="pitch17">Show pitch circles</label>
+<div class="result9" id="value17"></div>
+<div class="controls"><button class="primary" id="run17">Turn</button><button class="secondary" id="step17">One digit</button><button class="secondary" id="reset17">Reset</button></div>
+<input type="range" id="angle17" min="0" max="10" step=".001" value="0" aria-label="Table rotation in digits">
+<pre id="angleRead17"></pre>
+<p id="fit17"></p>
+<details open><summary>Drawing and fit</summary><p>Gray steel transfers motion between two brass gears. Each orange pitch circle marks where a gear would roll without slipping. The teeth extend past that line.</p>
+<p>The centers were read from <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000224/arrangement-and-rack-of-plan-25" target="_blank" rel="noopener">BAB/A/089, 1840</a>. This cutaway fits the nine trains to a common size. It keeps the central shaft fixed and shifts the others slightly.</p>
+<pre id="measure17"></pre>
+<p>The 180, 22 and 30 teeth, 20° involute profile and sliding pinion are engineering assumptions. The fit checks alignment and motion. It cannot establish Babbage’s exact tooth shapes, lift or bearings. Select a different train to reset the cutaway.</p></details>
+</section>

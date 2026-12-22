@@ -1,0 +1,26 @@
+<section class="panel" id="signedPanel">
+<h2>Signed arithmetic</h2>
+<div class="samples"><button id="exampleS">Five terms</button><button id="borrowS">1,000 − 1</button><button id="negativeS">7 − 8</button></div>
+<div class="samples"><button id="assemblyS">Engine</button><button id="drive28">Head gears</button><button id="controlS">Head barrel</button></div><div id="controls28" hidden><div class="samples"><button id="add28">Addition path</button><button id="sub28">Subtraction path</button></div><p id="story28"></p></div><div id="formulaS"></div>
+<details><summary>Edit cards and numbers</summary>
+<p>Choose the instruction separately from the sign of the stored number. Leave unused rows blank.</p>
+<div id="termsS"></div><p>Read order from left to right. Pick a different address to swap two numbers while keeping the operations in order.</p><div id="addressS"></div></details>
+<label class="slow"><input type="checkbox" id="partialsS">Store each partial sum</label>
+<div class="result9" id="valueS"></div>
+<div class="controls"><button class="primary" id="playS">Run series</button><button class="secondary" id="stepS">Step</button><button class="secondary" id="resetS">Reset</button></div>
+<div class="line9"><button class="secondary" id="prevS" aria-label="Previous cycle">‹</button><strong id="cycleS"></strong><button class="secondary" id="nextS" aria-label="Next cycle">›</button></div>
+<input type="range" id="timeS" min="0" step=".01" value="0" aria-label="Series time">
+<p id="storyS"></p>
+<div id="trackS"></div>
+<div id="barrelS"></div><div id="tracksS" hidden></div>
+<details open><summary>Card readers</summary>
+<small>Operations</small><div class="deckS" id="operationsS"></div>
+<small>Variables</small><div class="deckS" id="variablesS"></div>
+<p>Choose a card to jump to its first use. Gold shows a card being read. The head can still be working on the previous number.</p></details>
+<pre id="signS"></pre>
+<div class="line9"><select id="depthS" aria-label="Displayed levels"><option value="3">3 digits + sign</option><option value="40">40 digits + sign</option></select><select id="speedS" aria-label="Series speed"><option value="260">Slow</option><option value="143">Original pace</option><option value="550">Study</option></select></div>
+<details><summary>Read a negative total</summary>
+<p>The top wheel carries the sign. Even means positive or zero, odd means negative. Inside the head, −1 has forty nines and an odd sign. For storage the output mechanism subtracts that row of nines from zero and keeps the negative sign. The stored number is then a minus sign and a single 1.</p>
+<p id="rawS"></p></details>
+<details><summary>Evidence and limits</summary><p><a href="https://bhaven.org/uploads/3/4/0/3/34038663/bromleybabbage.pdf#page=13" target="_blank" rel="noopener">Bromley, figures 13 to 16</a> describes the four stages, overlapping schedules and sign conventions. The five-term example is from figure 14. F′ adds through nines. F borrows through zeros. F″ converts a negative result on output.</p><p>The two independent card strings and nine head settings follow the discussion on pages 43 and 44. The grouping, notation, six stud tracks and setting numbers are reconstructed. In the barrel view the selected studs push the levers. The drive that chooses the next setting is omitted. Rotation during the last three units is illustrative. The timing inside cycles, sign-wheel motion, store addresses and drive links are illustrative. This simulator stops on overflow. Babbage’s arrangement lacked that check. The fitted head and tail each use a 60-tooth wheel with two copies of the digits, so three teeth turn it one digit. One pinion keeps the direction of the center. Two reverse it. Both paths, the staggered gear faces and their sliding motion are hypotheses. The largest shaft adjustment is 5.19 pixels on the scan. The three-digit view brings the sign down for inspection. The other 37 digits still operate.</p></details>
+</section>
