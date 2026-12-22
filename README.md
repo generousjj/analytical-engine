@@ -1,5 +1,7 @@
 # The Analytical Engine
 
+**[Open the live interactive reconstruction](https://generousjj.github.io/analytical-engine/)**
+
 An interactive, browser-based 3D educational reconstruction of Charles Babbage's Analytical Engine, with particular attention to Plan 25 (1840) and related 1838 mechanism studies.
 
 **Archived project:** reconstruction 0.30, captured December 22, 2026 from saved Site version 29. This is an experimental and incomplete model, shared for others to study, fork, and extend. There is no promise of ongoing maintenance.
